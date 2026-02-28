@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up page</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .main{
+            width: 700px;
+            margin: 250px;
+        }
+        #user, #pass, #repeatpass{
+            width: 300px;
+        }
+        body{
+            background-color: lightblue
+        }
+    </style>
+</head>
+<body>
+    <center>
+        
+        <div class="form-control main">
+            <h2>Create Account</h2>
+            <input type="text" id="user" name="user" placeholder="Enter your username..." class="form-control">
+            <br>
+            <input type="text" id="pass" name="pass" placeholder="Enter your password..." class="form-control">
+            <br>
+            <input type="text" id="repeatpass" name="repeatpass" placeholder="Re-enter your password..." class="form-control">
+            <br>
+            <button id="button" class="form-control btn btn-primary" type="button" py-click="create">Create Account</button>
+            <br>
+            
+            
+            <h3 id="msg"></h3>
+
+
+
+            <script type="py" src="main.py"></script>
+        </div>
+    </center>
+
+<nav class="navbar navbar-expand-md navbar-light fixed-top bg-white shadow-sm">
+  <div class="container-fluid px-4">
+
+    <a class="navbar-brand fw-semibold" href="index.html"
+       style="font-family: 'Times New Roman', serif; font-size: 1.4rem;">
+      S.Y. 2025-2026 Intramurals
+    </a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Sign up</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Team_checker.html">Team checker</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="list.html">List of Players</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+</body>
+</html>
